@@ -1,0 +1,179 @@
+@font-face {
+    font-family: "Inter";
+    src: url(fonts/Inter-VariableFont_opsz\,wght.ttf);
+
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    font-family: "Inter";
+}
+
+.body {
+    width: 1112px;
+    margin: 64px auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header {
+    width: 1112px;
+    margin: 64px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav {
+    margin-left: auto;
+    width: 430px;
+    margin-right: -52px;
+   
+}
+
+nav span {
+    font-size: 15px;
+    line-height: 26px;
+    font-weight: 400;
+    padding: 0 10px;
+    color: rgba(94, 96, 122, 1) ;
+}
+
+
+
+main {
+    display: flex;
+    width: 730px;
+    flex-wrap: wrap;
+    margin: 0 32px 0 0;
+}
+
+main img {
+    width: 730px;
+    margin-bottom: 24px;
+}
+
+main h1 {
+    width: 350px;
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 56px;
+    margin-top: 8px;
+
+}
+
+.intro {
+    margin-left: auto;
+    width: 340px;
+    font-size: 15px;
+    line-height: 26px;
+    font-weight: 400;
+    color: rgba(94, 96, 122, 1) ;
+}
+
+button {
+    margin-top: 32px;
+    background-color: rgba(241, 93, 81, 1);
+    border: none;
+    width: 185px;
+    height: 48px;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 24px;
+    letter-spacing: 4px;
+}
+
+
+aside {
+    width: 350px; 
+    height: 511px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(0, 0, 26, 1);
+    color: rgba(255, 255, 255, 1);
+   
+}
+
+
+aside h2 {
+    font-size: 32px;
+    line-height: 32px;
+    font-weight: 700;
+    color: rgba(233, 170, 82, 1);
+    margin-top: 8px;
+}
+
+.inside {
+    padding: 24px;
+}
+
+
+hr {
+    border: 1px solid rgba(94, 96, 122, 1);
+    margin: 32px 0;
+    /* color: rgba(94, 96, 122, 0.3) ; */
+
+}
+
+.inside span {
+    color: rgba(197, 198, 206, 1); 
+    font-size: 15px;
+    line-height: 26px;
+    font-weight: 400;
+
+}
+
+.inside h3 {
+    font-size: 20px;
+    line-height: 24px;
+    margin:0 0 8px 0;
+}
+
+.inside div {
+        padding-bottom: 0;
+        margin-bottom: 0;
+}
+
+footer {
+    display: flex;
+    margin: 64px 0;
+    height: 130px;
+    justify-content: space-between;
+}
+
+footer img {
+margin: 0 24px 0 0;
+height: 130px;
+}
+
+footer div {
+   margin: -32px 40px 0 0;
+   padding: 8px 0;
+   width: 219px;
+
+}
+
+footer h2 {
+    font-size: 32px;
+    line-height: 32px;
+    font-weight: 700;
+    color: rgba(241, 93, 81, 1);
+    margin-bottom: 0;
+}
+
+footer h4 {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 700;
+    color:rgba(0, 0, 26, 1); 
+    margin: 8px 0;
+}
+
+footer span {
+    font-size: 15px;
+    line-height: 26px;
+    font-weight: 400;
+    color: rgba(94, 96, 122, 1);
+  
+    
+}
